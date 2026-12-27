@@ -220,8 +220,8 @@ ol {
   color: #fff;
   font-family: "Fira Sans Condensed", sans-serif;
   font-size: 18px;
-  font-weight: 400; 
-  background-color: transparent; 
+  font-weight: 400;
+  background-color: transparent;
   min-height: 27px;
   min-width: 225px;
   
@@ -238,7 +238,7 @@ ol {
 
 .search-form__pseudo-checkbox {
   width: 20px;
-  height: 20px;         
+  height: 20px;
   border: 1px solid #fff;
   padding: 1px;
 }
