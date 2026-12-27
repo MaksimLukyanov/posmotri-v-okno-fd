@@ -58,7 +58,6 @@ ol {
   flex-direction: row;
   align-items: flex-end;
   width: 1140px;
-  height: 534px;
   gap: 30px;
 }
 
@@ -112,7 +111,7 @@ ol {
   flex-direction: column;
   gap: 30px;
   height: 298px;
-   overflow-y: auto;
+  overflow-y: auto;
 }
 
 .content__video-card {
